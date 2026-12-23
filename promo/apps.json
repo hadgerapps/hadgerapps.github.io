@@ -1,5 +1,23 @@
 [
   {
+    "bundleId": "com.hadger.postern",
+    "name": "Postern",
+    "oneLiner": "A brick breaker about finding the way in. No ads, and it plays offline.",
+    "storeUrl": "https://apps.apple.com/app/id6832474606",
+    "iconUrl": "https://hadgerapps.github.io/postern/apple-touch-icon.png",
+    "slug": "postern",
+    "liveSince": "2026-11-16"
+  },
+  {
+    "bundleId": "com.hadger.sampler",
+    "name": "Sampler",
+    "oneLiner": "Turns a photo you pick into a counted cross-stitch chart, with the floss worked out.",
+    "storeUrl": "https://apps.apple.com/app/id6821703061",
+    "iconUrl": "https://hadgerapps.github.io/sampler/apple-touch-icon.png",
+    "slug": "sampler",
+    "liveSince": "2026-11-06"
+  },
+  {
     "bundleId": "com.hadger.sigil",
     "name": "SIGIL",
     "oneLiner": "Turns a phrase into a luminous circular glyph that only the app can read back.",

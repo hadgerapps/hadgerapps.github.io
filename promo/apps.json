@@ -146,7 +146,7 @@
   {
     "bundleId": "com.hadger.sift",
     "name": "Sift",
-    "oneLiner": "Dump what is on your mind; Sift sorts it into act on, noise, and keeps coming back.",
+    "oneLiner": "Write down what is on your mind; Sift sorts out what to act on and what keeps coming back.",
     "storeUrl": "https://apps.apple.com/app/id6779903351",
     "iconUrl": "https://hadgerapps.github.io/sift/apple-touch-icon.png",
     "slug": "sift",
